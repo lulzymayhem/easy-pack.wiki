@@ -3,3 +3,4 @@ Using EasyPack is very easy. Type in `easy-pack` and you will be greeted with a 
 * `synchronize` will synchronize your package lists with those of the repository.
 * `update` will perform a system-wide update as well as synchronize your package lists
 * `search` will be followed by a prompt. This will search the package database and return any results.
+At the moment, the apt part does not have the search function.
